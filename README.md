@@ -1,4 +1,4 @@
-(https://github.com/user-attachments/files/36764293/index.1.html)
+<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
